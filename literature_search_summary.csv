@@ -1,0 +1,26 @@
+v1_rank,candidate_id,cruise_ids,scufn_neighbours_500km,queries,n_queries,n_ok,n_failed
+1,DS26-SMT-29.8N-055.1W,AT39-01;AT39-06,Lynch (338 km); Congress (370 km); Hodges (422 km),AT39-01 cruise seamount | AT39-06 cruise seamount | Lynch seamount | Congress seamount | Hodges seamount | Atlantic seamount 30N 55W,18,10,8
+2,DS26-SMT-71.2S-130.3W,NBP1005;NBP1210,Amundsen (351 km); Dotson-Getz (411 km); Hobbs (419 km),NBP1005 cruise seamount | NBP1210 cruise seamount | Amundsen seamount | Dotson-Getz seamount | Hobbs seamount | Marie Byrd Seamounts,18,7,11
+3,DS26-SMT-20.1S-152.6W,NONE,Rigault de Genouilly (127 km); Ari'i Moana (151 km); La Confiance (152 km),Rigault de Genouilly seamount | Ari'i Moana seamount | La Confiance seamount | Cook Islands seamount multibeam mapping | Austral seamount chain bathymetry,15,8,7
+4,DS26-SMT-31.4N-053.7W,KN180-01;MGL2406,Lynch (153 km); Congress (212 km); Suhm (308 km),KN180-01 cruise seamount | MGL2406 cruise seamount | Lynch seamount | Congress seamount | Suhm seamount | Atlantic seamount 31N 54W,18,10,8
+5,DS26-SMT-15.7S-170.0W,KM0703,Tonga (229 km); Savage (318 km); Antiope (330 km),KM0703 cruise seamount | Tonga seamount | Savage seamount | Antiope seamount | Samoa seamount multibeam,15,7,8
+6,DS26-SMT-56.4S-171.6E,NBP0701,Southwest Pacific (120 km); Subantarctic (179 km); Campbell (199 km),NBP0701 cruise seamount | Southwest Pacific seamount | Subantarctic seamount | Campbell seamount | Macquarie seamount 56S 172E,15,7,8
+7,DS26-SMT-11.3S-080.7E,NONE,Mid-Indian Ocean (161 km),Mid-Indian Ocean seamount | Indian Ocean seamount 11S 80E,6,3,3
+8,DS26-SMT-08.4N-105.7W,AT37-05;RAPA01WT,Siqueiros (30 km); Torres (135 km); Mendoza (206 km),AT37-05 cruise seamount | RAPA01WT cruise seamount | Siqueiros seamount | Torres seamount | Mendoza seamount | 8°20'N seamount chain East Pacific Rise,18,8,10
+9,DS26-SMT-36.1S-090.3E,NONE,Geelvinck (151 km); Ninetyeast (384 km),Geelvinck seamount | Ninetyeast seamount | MH370 search bathymetry seamounts | MH370 geomorphology southeast Indian Ocean,12,5,7
+10,DS26-SMT-55.3S-132.2E,NONE,NONE,Australian-Antarctic Basin seamount,3,2,1
+11,DS26-SMT-15.1N-177.3E,NONE,Banji (87 km); Qianji (90 km); Fengzhao (111 km),Banji seamount | Qianji seamount | Fengzhao seamount | Marshall Islands seamount multibeam,12,5,7
+12,DS26-SMT-20.5S-159.7W,NONE,Eclipse (163 km); Aguila (207 km); Petelin (277 km),Eclipse seamount | Aguila seamount | Petelin seamount | Cook Islands seamount multibeam mapping | Rarotonga seamount bathymetry,15,6,9
+13,DS26-SMT-28.4S-162.4W,NONE,Durham (193 km),Durham seamount | Cook Islands seamount multibeam mapping,6,2,4
+14,DS26-SMT-27.7N-176.1E,MGL1004,Bernard (137 km); West (219 km); Hawaiian (327 km),MGL1004 cruise seamount | Bernard seamount | West seamount | Hawaiian seamount | seamount 27N 176E multibeam,15,6,9
+15,DS26-SMT-19.6S-161.4W,NONE,Eclipse (220 km); Aguila (268 km); Petelin (360 km),Eclipse seamount | Aguila seamount | Petelin seamount | Cook Islands seamount multibeam mapping,12,5,7
+16,DS26-SMT-30.7S-107.8E,KNOX04RR;RR1603;RR1604,Pelsaert (114 km); Brouwer (179 km); Naturaliste (241 km),KNOX04RR cruise seamount | RR1603 cruise seamount | RR1604 cruise seamount | Pelsaert seamount | Brouwer seamount | Naturaliste seamount | Wharton Basin seamount,21,9,12
+17,DS26-SMT-28.1N-154.7E,RR0913,Sashiba (27 km); Tsumi (29 km); Yonemura (61 km),RR0913 cruise seamount | Sashiba seamount | Tsumi seamount | Yonemura seamount | Japan Coast Guard seamount survey northwest Pacific,15,5,10
+18,DS26-SMT-20.3S-160.7W,PD19T301,Eclipse (193 km); Aguila (194 km); Petelin (283 km),PD19T301 cruise seamount | Eclipse seamount | Aguila seamount | Petelin seamount | Cook Islands seamount multibeam mapping,15,6,9
+19,DS26-SMT-42.1N-032.0W,NONE,Petrov (85 km); Kurchatov (188 km); Mid-Atlantic (247 km),Petrov seamount | Kurchatov seamount | Mid-Atlantic seamount | Mid-Atlantic Ridge flank seamount 42N,12,5,7
+20,DS26-SMT-42.1N-141.4W,NONE,McKernan (33 km); Spilhaus (67 km); Vacquier (122 km),McKernan seamount | Spilhaus seamount | Vacquier seamount | McKernan Seamount,12,4,8
+21,DS26-SMT-25.8N-178.3W,HNRO17RR,Castellano (84 km); Kalaniopuu (195 km); Salmon (223 km),HNRO17RR cruise seamount | Castellano seamount | Kalaniopuu seamount | Salmon seamount | Hawaiian Ridge seamount 26N 178W,15,6,9
+22,DS26-SMT-35.8S-156.1W,EW9602;MGLN13MV,NONE,EW9602 cruise seamount | MGLN13MV cruise seamount | South Pacific seamount 36S 156W,9,4,5
+23,DS26-SMT-20.7S-081.8E,NONE,Osborn (258 km); Yugu (394 km); Langseth (399 km),Osborn seamount | Yugu seamount | Langseth seamount | Indian Ocean seamount 20S 82E,12,7,5
+24,DS26-SMT-13.7N-156.2W,KM1923;TUIM02MV,De Krafft (30 km); Clarion (128 km); Hodges (159 km),KM1923 cruise seamount | TUIM02MV cruise seamount | De Krafft seamount | Clarion seamount | Hodges seamount | De Krafft Seamount,18,7,11
+25,DS26-SMT-11.2S-103.0W,NONE,Bauer (238 km),Bauer seamount | East Pacific seamount 11S 103W,6,2,4

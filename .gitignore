@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data_grids/
+data_catalogs/
+data_cache/
+scratch/
+_referee_audit/
+logs_*.txt
+.DS_Store

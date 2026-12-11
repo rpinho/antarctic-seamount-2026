@@ -1,0 +1,8 @@
+The text (README.md, REPORT_DEEP_SEA.md) and figures (fig*.png) of this release are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Copyright (c) 2026 Ricardo Pinho.
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Code and data tables are licensed under the MIT License (see LICENSE).
+Third-party data used by the scripts (GEBCO, GMRT, Scripps grids, catalogs, gazetteers, IBCSO, EMODnet, R2R)
+remain under their providers' own terms; see the Data section of README.md.

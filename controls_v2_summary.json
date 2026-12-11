@@ -1,0 +1,98 @@
+{
+  "e2e": {
+    "all_pool": {
+      "n": 667,
+      "s1_raw_peak": 664,
+      "s1_morph": 635,
+      "s1_seeded": 513,
+      "s1_wilson95": [
+        0.7356482440960324,
+        0.7995004407798012
+      ]
+    },
+    "orig13_dev": {
+      "n": 13,
+      "s1_raw_peak": 13,
+      "s1_morph": 13,
+      "s1_seeded": 13
+    },
+    "heldout50": {
+      "n": 50,
+      "s1_raw_peak": 50,
+      "s1_morph": 49,
+      "s1_seeded": 40,
+      "s2_center_evaluated": 50,
+      "s2_center_pass": 24,
+      "s2_fetch_failed": 0,
+      "e2e_pass": 22,
+      "e2e_wilson95": [
+        0.3116198721023534,
+        0.5769421319985648
+      ],
+      "e2e_height_mae_m": 184.0808485677663,
+      "e2e_height_median_err_m": -7.64382937868902
+    }
+  },
+  "corridor_oos": {
+    "draws": 876,
+    "deep_catalog_clear": 364,
+    "tid_query_failures": 0,
+    "tid_histogram_of_deep_clear_points": {
+      "10": 1,
+      "11": 100,
+      "17": 1,
+      "40": 239,
+      "41": 11,
+      "44": 9,
+      "70": 3
+    },
+    "n_seeds": 100,
+    "n_evaluated": 100,
+    "n_fetch_failed": 0,
+    "n_stage2_pass": 0,
+    "n_pass_and_catalog_clear": 0,
+    "pass_rate_wilson95": [
+      0.0,
+      0.03699480747600191
+    ],
+    "n_peak_tid11": 85
+  },
+  "structural_heldout": {
+    "draws": 108,
+    "n_lines": 539,
+    "n_seeds": 60,
+    "n_evaluated": 60,
+    "n_fetch_failed": 0,
+    "n_stage2_pass": 0,
+    "pass_rate_wilson95": [
+      0.0,
+      0.06017393047793289
+    ],
+    "by_type": {
+      "Escarpment": {
+        "sum": 0,
+        "count": 8
+      },
+      "Fracture Zone": {
+        "sum": 0,
+        "count": 21
+      },
+      "Ridge": {
+        "sum": 0,
+        "count": 18
+      },
+      "Spur": {
+        "sum": 0,
+        "count": 2
+      },
+      "Trench": {
+        "sum": 0,
+        "count": 5
+      },
+      "Trough": {
+        "sum": 0,
+        "count": 6
+      }
+    }
+  }
+}

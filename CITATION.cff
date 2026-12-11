@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this release, please cite it as below."
+title: "An uncataloged ~1.1–1.4 km seamount off West Antarctica in public bathymetry grids (release v2)"
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+version: "2.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/rpinho/antarctic-seamount-2026"
+keywords:
+  - seamounts
+  - bathymetry
+  - GEBCO
+  - GMRT
+  - satellite gravity
+abstract: >-
+  An audit of 25 seamount candidates from a global search of GEBCO 2026, GMRT multibeam and
+  Scripps satellite gravity against five global seamount catalogs and the GEBCO SCUFN gazetteer.
+  One edifice (#2, 71.2°S 130.3°W) is supported by ship multibeam soundings; five more are plausible.
+  Text and figures are CC-BY-4.0 (LICENSE-docs).

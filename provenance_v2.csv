@@ -1,0 +1,14 @@
+v1_rank,source,id,detail,summit_inside,dist_km,window_frac
+2,IBCSO v2 RID,11114,"NBP1210.xyz (NCEI, Multibeam, TID 11)",True,0.0,1.0
+6,IBCSO v2 RID,10921,"NBP0701.xyz (NCEI, Multibeam, TID 11)",True,0.0,0.65
+6,IBCSO v2 RID,11195,"nz_subantarctic_mbes.xyz (NIWA, Multibeam, TID 11)",True,0.0,0.35
+10,IBCSO v2 RID,10999,"MR12_05_Leg2.xyz (JAMSTEC, Multibeam, TID 11)",True,0.0,1.0
+11,R2R generalized track,KM1206A,,False,3.3,
+11,R2R generalized track,KM1209,,False,3.2,
+11,R2R generalized track,KM1224,,False,3.2,
+12,R2R generalized track,NA176,,False,12.0,
+13,R2R generalized track,RR1816,,False,3.6,
+15,R2R generalized track,NA176,,False,154.4,
+15,R2R generalized track,TN426,,False,15.7,
+19,EMODnet source_references (release 2024),hi_jun-ago_10_2009,EDMO 590; https://cdi-bathymetry.seadatanet.org/report/edmo/590/hi_jun-ago_10_2009,True,0.0,
+22,R2R generalized track,MGLN13MV,,False,12.0,
