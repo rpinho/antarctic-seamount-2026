@@ -1,5 +1,7 @@
 # An uncataloged ~1.1–1.4 km seamount off West Antarctica in public bathymetry grids (release v2)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25105098.svg)](https://doi.org/10.5281/zenodo.25105098)
+
 This repository audits a global search for deep-sea seamounts at least 1,000 m tall that are visible in public bathymetry (GEBCO 2026 at 15″, GMRT multibeam) and satellite gravity (Scripps `curv_34.1` vertical gravity gradient) but are not listed in five global seamount catalogs or the GEBCO SCUFN gazetteer. Release v2 re-examines the 25 candidates of release v1 after six rounds of independent referee review and keeps only what survives. One edifice is supported by ship multibeam soundings: that is the result of this release. Five more are plausible but rest partly on GEBCO cells that no sounding available to us confirms; they are listed as a secondary table. The 2 tallest v1 candidates (#1, #3) are cataloged knolls.
 
 ## Summary
